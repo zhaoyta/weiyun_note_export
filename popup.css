@@ -1,0 +1,142 @@
+:root {
+  --bg: #f3f6f4;
+  --card: #ffffff;
+  --text: #1a2e24;
+  --muted: #5c7268;
+  --accent: #1f7a4c;
+  --accent-hover: #17633d;
+  --border: #d5e0da;
+  --danger: #b42318;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 300px;
+  font: 14px/1.45 "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  color: var(--text);
+  background: linear-gradient(160deg, #e8f2ec 0%, var(--bg) 55%, #eef3f0 100%);
+}
+
+main {
+  padding: 16px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.hint {
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.hint code {
+  font-size: 11px;
+  background: #e4ebe6;
+  padding: 1px 4px;
+  border-radius: 3px;
+}
+
+button {
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  background: var(--accent);
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: var(--accent-hover);
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.status {
+  margin-top: 12px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  font-size: 13px;
+}
+
+.status.running {
+  border-color: #9bc4ad;
+}
+
+.status.done {
+  border-color: #7db992;
+  color: var(--accent);
+}
+
+.status.error {
+  border-color: #f0b4ae;
+  color: var(--danger);
+}
+
+.progress-wrap {
+  margin-top: 8px;
+  height: 6px;
+  border-radius: 999px;
+  background: #dce6e0;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background: var(--accent);
+  transition: width 0.2s ease;
+}
+
+.collect {
+  margin: 0 0 12px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #fff;
+  border: 1px solid var(--border);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.collect span {
+  color: var(--accent);
+}
+
+button.secondary {
+  margin-top: 8px;
+  background: #fff;
+  color: var(--text);
+  border: 1px solid var(--border);
+  font-weight: 500;
+}
+
+button.secondary:hover:not(:disabled) {
+  background: #eef5f1;
+}
+
+.hint strong {
+  color: var(--text);
+}
+
+.detail {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  min-height: 1.2em;
+  word-break: break-all;
+}

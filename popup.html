@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>微云笔记导出</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main>
+    <h1>微云笔记导出</h1>
+    <p class="hint">
+      <strong>第一步</strong>：打开笔记页，在左侧列表<strong>向下滚动</strong>，把所有分页都加载出来（本窗口会显示已采集数量）。<br />
+      <strong>第二步</strong>：数量够了再点导出，会逐条点击笔记获取正文并打包 ZIP。
+    </p>
+
+    <div id="collectBox" class="collect">
+      已采集 <span id="collectCount">0</span>
+      <span id="collectTotalWrap"> / <span id="collectTotal">?</span></span>
+    </div>
+
+    <button id="exportBtn" type="button">导出已采集笔记为 ZIP</button>
+    <button id="clearBtn" type="button" class="secondary">清空采集缓存</button>
+
+    <div id="status" class="status idle">请先滚动列表完成采集</div>
+    <div class="progress-wrap" hidden>
+      <div id="progressBar" class="progress-bar"></div>
+    </div>
+    <p id="detail" class="detail"></p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
